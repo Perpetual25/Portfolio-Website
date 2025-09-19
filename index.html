@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>My Web Developer Portfolio</title>
+  <style>
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: linear-gradient(135deg, rgba(220, 208, 255, 0.6), rgba(238, 210, 255, 0.6), rgba(255, 220, 240, 0.6));
+  color: #333;
+}
+
+
+
+    .profile-pic {
+  width: 120px;          /* size of your picture */
+  height: 120px;
+  border-radius: 50%;    /* makes it circular */
+  object-fit: cover;     /* keeps the face centered */
+  border: 3px solid #fff;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.2);
+  margin-bottom: 1rem;
+}
+
+header {
+  background: linear-gradient(135deg, #4A90E2, #9013FE);
+  color: #fff;
+  padding: 2rem;
+  text-align: center;
+}
+
+header h1 {
+  color: #ffffff;
+  font-weight: 800;   /* extra bold */
+  font-size: 2.5rem;  /* slightly larger */
+  margin: 0;
+}
+
+header p {
+  color: #ffffff;
+  font-weight: 600;   /* bold tagline */
+  font-size: 1.2rem;  /* bigger tagline */
+  margin-top: 0.5rem;
+}
+
+
+    .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1.5rem;
+      padding: 2rem;
+      max-width: 1200px;
+      margin: auto;
+    }
+    .project-card {
+  background: rgba(235, 222, 255, 0.85); /* soft pastel lilac */
+  padding: 1.5rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  transition: transform .2s ease, box-shadow .3s ease;
+}
+
+
+.project-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 16px rgba(0,0,0,0.2);
+  border-left: 5px solid #a77fff;  /* pastel purple stripe */
+}
+
+
+.project-card h2 {
+  color: #4a2c82; /* deep purple */
+}
+
+.project-card p {
+  color: #5c4a72; /* muted purple-gray */
+}
+
+    .project-card p {
+      font-size: .95rem;
+      margin: 0 0 1rem;
+      color: #666;
+    }
+    .project-card a {
+  text-decoration: none;
+  color: #4A90E2;       /* link color */
+  font-weight: bold;
+  transition: color 0.3s ease;
+}
+
+.project-card a:hover {
+  color: #9013FE;       /* hover color */
+}
+
+footer {
+  background: linear-gradient(135deg, #4A90E2, #9013FE); /* same as header */
+  color: #fff;
+  text-align: center;
+  padding: 1rem;
+  margin-top: 2rem;
+}
+
+footer a {
+  color: #ffd6ff;   /* soft pastel pink/purple */
+  text-decoration: none;
+  font-weight: bold;
+  transition: color 0.3s ease;
+}
+
+footer a:hover {
+  color: #ffe0f7;   /* lighter shade on hover */
+}
+
+
+  </style>
+</head>
+<body>
+  <header>
+    <img src="pic.jpg" alt="my picture" class="profile-pic">
+    <h1>Perpetual Obu-Amu</h1>
+    <p>I am a Web Developer | HTML • CSS • JavaScript • React</p>
+  </header>
+
+  <section class="projects">
+    <div class="project-card">
+      <h2>Project One</h2>
+      <p>A Sexual Health Education Website</p>
+      <a href="https://bee-aware.vercel.app/" target="_blank">View Project</a>
+    </div>
+
+    <div class="project-card">
+        <h2>Project Two</h2>
+        <p>A trusted Global Freight Solution</p>
+        <a href="https://jetwaveinnovation.com/" target="_blank">View Project</a>
+      </div>
+
+      <div class="project-card">
+        <h2>Project Three</h2>
+        <p>A luxury travel company website</p>
+        <a href="https://pebbletravel.co.ke/tours/
+        " target="_blank">View Project</a>
+      </div>
+
+      <div class="project-card">
+        <h2>Project Four</h2>
+        <p>A drug pharma Company</p>
+        <a href="https://carevita.net/store/"
+         target="_blank">View Project</a>
+      </div>
+
+      <div class="project-card">
+        <h2>Project Five</h2>
+        <p>Steemex Exchange</p>
+        <a href="https://steemx.exchange/login
+        "
+         target="_blank">View Project</a>
+      </div>
+
+    <div class="project-card">
+      <h2>Project Six</h2>
+      <p>An Australian Oil and Gas Website</p>
+      <a href="https://zenco.it.com/myzenco/" target="_blank">View Project</a>
+    </div>
+
+    <div class="project-card">
+      <h2>Project Seven</h2>
+      <p>A responsive individual portfolio website</p>
+      <a href="https://asamamodupe.com/" target="_blank">View Project</a>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 Perpetual Obu-Amu | <a href="perpetualobuamu@gmail.com">Contact Me</a></p>
+  </footer>
+  
+</body>
+</html>
